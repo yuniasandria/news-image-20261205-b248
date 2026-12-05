@@ -4,7 +4,8 @@
 - Repo: https://github.com/yuniasandria/news-image-20261205-b248
 - Competition: news-image-20261205, "Sum up 5 December's world news in one image"
 - FREE, pot $100, paid top 50. Deadline 2026-12-07T00:00:00Z.
-- HEAD commit: (filled after first commit; see batch log for final sha)
+- HEAD commit: recorded in the batch log
+  (~/workspace/goals/make-fun-bounty-entries/hidden_files/batch248-log.md)
 - Render sha256: e57d54dc8c5e967b5606428e93220f8f10c3a23fd310729f92790a5673feb84b
 - Render: 1024 x 1024 PNG, 40,586 bytes (limit 1 MiB), 40 stories, 8 sections, 0 text overflow
 - Verification: Pillow-free Python 3.13.18 as nobody, `python3.13 -P -s`, exit 0;
