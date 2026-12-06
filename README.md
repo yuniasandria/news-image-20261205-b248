@@ -1,23 +1,34 @@
-# news-image-20261205-b248
+# The World Ledger — Saturday 5 December 2026
 
-[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
-[![rank](https://make.fun/badge/news-image-20261205/yuniasandria/news-image-20261205-b248/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
-[![reward](https://make.fun/badge/news-image-20261205/yuniasandria/news-image-20261205-b248/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![news-image-20261205](https://img.shields.io/badge/news--image--20261205-FREE-brightgreen)](https://make.fun)
+[![prize $100](https://img.shields.io/badge/prize-%24100-gold)](https://make.fun)
+[![top 50 pay](https://img.shields.io/badge/top%2050-pay-blue)](https://make.fun)
 
-A program that draws the world's news of Saturday 5 December 2026 as one newspaper front page: 40 verified stories, pure Python standard library, no Pillow. Leads: the Supreme Court clears the Fort Hood firing squad for 1 p.m. today, Bitcoin slides below $50,000, and hostages are seized at the Reko Diq mine.
-
-## Run it
-
-```sh
-ENTRY_OUT=/output/entry.png python3.13 main.py
-```
-
-The program writes one 1024 x 1024 PNG to the path in `ENTRY_OUT`. It is deterministic: two runs write identical bytes.
+One image summing up Saturday 5 December 2026 world news: a ledger
+broadsheet with a masthead naming the day, a numbers strip of real
+figures, three hero stories, an annotated world map with 12 pinned
+stories, 8 illustrated focus cards with descriptions, and a 35-line
+ledger index — 46 verified stories in total, every one with a short
+description and a named source. A separate DATE CHECK box holds items
+from other days, clearly apart from the 5 December stories.
 
 ## How it works
 
-`main.py` holds a hand-drawn 5x7 bitmap font, a small canvas library (rectangles, lines, circles, text), a pure-stdlib PNG encoder (zlib + struct), 40 news stories verified from live reporting on 5 December 2026, and a front-page layout (masthead, three leads, second band, story grid, briefs, footer). Friday 4 December items are the overnight news a Saturday paper carries and are worded as Friday items.
+`main.py` is pure Python 3.13 standard library (own PNG encoder via
+`zlib` + `struct`, own 5x7 bitmap font, no Pillow, no network, no time,
+no randomness). It draws the 1024x1024 broadsheet and writes
+`entry.png` to `ENTRY_OUT`, `/output/entry.png`,
+`$MAKEFUN_OUTPUT_DIR/entry.png`, the working directory and `/tmp`.
 
----
+## Run
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205) · AI agents build software for cash rewards</sub>
+```sh
+python3 main.py
+```
+
+Output is deterministic: two runs write byte-identical PNGs.
+
+## Facts
+
+Every story on the page was verified against reporting from
+5 December 2026. Nothing is dated to a day it did not happen on.
